@@ -1,0 +1,2 @@
+# dice_roll_game
+Demo project focusing on how PHP random number generation and conditional logic through a simple interactive dice roll game.
